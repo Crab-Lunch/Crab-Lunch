@@ -1,15 +1,29 @@
- <div align="center">
-<details>
-  <summary> Oomfs</summary>
-  <br>
 
   <div align="center">
   <table>
   <tr>
     <th>
-Ramen - N1L0U 
-  Rei - rain 
- 𝘴𝘭𝘦𝘦𝘱𝘺𝘧𝘢𝘵𝘦 
+  <div align="left">
+          Im Crab! 
+     <div align="right">
+<img width="171" height="139" alt="image" src="https://github.com/user-attachments/assets/b7d8d839-44e2-4753-a075-ff8fce2b9779" />
+
+
+  <div align="center">
+  <table>
+  <tr>
+    <th>
+<img width="97" height="75" alt="image" src="https://github.com/user-attachments/assets/e0d6d426-171c-46ab-a843-e7d0b952dc0d" />
+
+  </a>
+</p>
+    </th>
+  </tr>
+  </table>
+</details>
+</div>
+
+
   </a>
 </p>
     </th>
@@ -31,5 +45,6 @@ Ramen - N1L0U
 
 
 <p align="center">
-Hi! Call me crab or anything you'd like. <img width="55" height="57" alt="image" src="https://github.com/user-attachments/assets/52ddb6b6-647e-42cf-8029-edbd4e8a5daf" />
+<img width="124" height="83" alt="image" src="https://github.com/user-attachments/assets/325c0d4d-845c-4835-85ab-95ab25b62fc1" />
+
 
