@@ -7,30 +7,17 @@
           Im Crab! 
      <div align="right">
 <img width="171" height="139" alt="image" src="https://github.com/user-attachments/assets/b7d8d839-44e2-4753-a075-ff8fce2b9779" />
-
+       
+  </a>
+</p>
+    </th>
+  </tr>
+  </table>
+</details>
+</div>
 
   <div align="center">
-  <table>
-  <tr>
-    <th>
 <img width="97" height="75" alt="image" src="https://github.com/user-attachments/assets/e0d6d426-171c-46ab-a843-e7d0b952dc0d" />
-
-  </a>
-</p>
-    </th>
-  </tr>
-  </table>
-</details>
-</div>
-
-
-  </a>
-</p>
-    </th>
-  </tr>
-  </table>
-</details>
-</div>
 
 
 
